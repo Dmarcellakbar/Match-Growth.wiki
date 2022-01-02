@@ -1,3 +1,5 @@
+![](https://bincangpos.com/wp-content/uploads/2021/12/umm-sains.jpg)
+
  (MnG) Match and Growth: Study for Children with Down Syndrome Disease
 
 Satria Filailli, Dicky Marcellino Akbar, Retno Muji Rahayu, Daininggis Restu Ilahi, Moh.Miftachul Fadhli
